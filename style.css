@@ -1,0 +1,13 @@
+body {
+    background-color: #6600cc;
+    font-family: Verdana;
+}
+a {
+    color: #ffff00;
+}
+h1 {
+    color: #00ff00;
+}
+p, ul, td {
+    color: #ffffff;
+}
